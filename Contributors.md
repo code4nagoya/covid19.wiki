@@ -16,7 +16,7 @@ V２.0: 2020/03/１２-2020/03/25(proceeding)
 | PR person | *[takeyabu](https://github.com/ozo360) |
 | PR person | *[Hiroshi Kato](https://github.com/warumonogakari) |
 
-* 新規メンバー
+ * 新規メンバー
 
 V1.0: 2020/03/09-2020/03/12
 
