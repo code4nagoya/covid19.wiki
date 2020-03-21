@@ -19,7 +19,7 @@ V1.0: 2020/03/09-2020/03/12
 | Engineer | [Shotaro Ishihara](https://github.com/upura)
 | Engineer | [Tetsuji Ishii](https://github.com/tetsuji1122) |
 | Engineer | [Yuta Mizuki](https://github.com/mziyut)
-| Engineer | [Yoshio Mitsuyoshi](https://github.com/YoshiokaMitsuyoshi) |
+| Engineer | [Mitsuyoshi Yoshioka](https://github.com/YoshiokaMitsuyoshi) ([Code for Aichi](https://www.code4aichi.org/)) |
 | Negotiator | [Naoto Mukai](http://www.srmt.nitech.ac.jp/~siramatu/) |
 | Negotiator | Shun Shiramatsu |
 | Headhunter | Naoki Iwasawa |
