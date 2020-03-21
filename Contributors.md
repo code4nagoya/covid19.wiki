@@ -6,6 +6,7 @@ V1.0: 2020/03/09-2020/03/12
 
 | Position        | Name              |
 | ----------------| ---------------------|
+| Engineer/Project facilitation |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) (Code for Nagoya) |
 | Data Operator   | Takaya Shibagaki |
 | Data Operator   | [Hidekazu Aoshima](https://github.com/blue-islands) |
 | Data Operator   | Misuzu Hayashi |
@@ -22,6 +23,6 @@ V1.0: 2020/03/09-2020/03/12
 | Negotiator | Shun Shiramatsu |
 | Negotiator | [Naoto Mukai](http://www.srmt.nitech.ac.jp/~siramatu/) |
 | Headhunter | Naoki Iwasawa |
-| Engineer/Project facilitation |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) (Code for Nagoya) |
+
 
 ほかにもたくさんの方のご協力に感謝です！！！
