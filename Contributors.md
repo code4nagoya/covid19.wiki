@@ -12,7 +12,7 @@ V1.0: 2020/03/09-2020/03/12
 | Engineer        |  [1coin](https://github.com/1coin178) |
 | Engineer | [Amay077](https://github.com/amay077) |
 | Engineer/Designer | [ctyo](https://github.com/ctyo) |
-| Engineer/Project facilitator |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) (Code for Nagoya) |
+| Engineer/Project facilitator |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) ([Code for Nagoya](https://www.code4.nagoya/)) |
 | Engineer | [isy](https://github.com/isy)
 | Engineer | [MOCHI*2](https://github.com/fussy113) |
 | Engineer | [Psyduck](https://github.com/yukou-isshiki) |
