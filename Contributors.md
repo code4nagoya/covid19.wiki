@@ -1,7 +1,9 @@
 
 V1.0: 2020/03/09-2020/03/12
-| Name | Position |
-| Hajime Miyauchi | Project facilitation |
+
+| Position        | Name                 |
+| ----------------| ---------------------|
+| [Hajime Miyauchi](https://github.com/hajime-miyauchi) | Project facilitation |
 
 
 
