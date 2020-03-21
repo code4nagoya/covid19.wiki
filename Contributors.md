@@ -8,7 +8,7 @@ V1.0: 2020/03/09-2020/03/12
 | ----------------| ---------------------|
 | Data Operator   | [Hidekazu Aoshima](https://github.com/blue-islands) |
 | Data Operator   | Misuzu Hayashi |
-| Data Operator   | Takaya Shibagaki |
+| Data Operator   | [Takaya Shibagaki](https://github.com/takayashibagaki) |
 | Engineer        |  [1coin](https://github.com/1coin178) |
 | Engineer | [Amay077](https://github.com/amay077) |
 | Engineer/Designer | [ctyo](https://github.com/ctyo) |
