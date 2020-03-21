@@ -6,13 +6,13 @@ V1.0: 2020/03/09-2020/03/12
 
 | Position        | Name              |
 | ----------------| ---------------------|
-| Engineer/Project facilitation |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) (Code for Nagoya) |
 | Data Operator   | [Hidekazu Aoshima](https://github.com/blue-islands) |
 | Data Operator   | Misuzu Hayashi |
 | Data Operator   | Takaya Shibagaki |
 | Engineer        |  [1coin](https://github.com/1coin178) |
 | Engineer | [Amay077](https://github.com/amay077) |
 | Engineer/Designer | [ctyo](https://github.com/ctyo) |
+| Engineer/Project facilitation |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) (Code for Nagoya) |
 | Engineer | [isy](https://github.com/isy)
 | Engineer | [MOCHI*2](https://github.com/fussy113) |
 | Engineer | [Psyduck](https://github.com/yukou-isshiki) |
