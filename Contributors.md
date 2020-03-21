@@ -21,6 +21,7 @@ V1.0: 2020/03/09-2020/03/12
 | Engineer | [Shotaro Ishihara](https://github.com/upura)
 | Negotiator | Shun Shiramatsu |
 | Negotiator | [Naoto Mukai](http://www.srmt.nitech.ac.jp/~siramatu/) |
+| Headhunter | Naoki Iwasawa |
 | Engineer/Project facilitation |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) (Code for Nagoya) |
 
 ほかにもたくさんの方のご協力に感謝です！！！
