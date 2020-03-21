@@ -1,1 +1,1 @@
-- Contributors
+- https://github.com/code4nagoya/covid19/wiki/Contributors
