@@ -1,6 +1,18 @@
 
 V２.0: 2020/03/１２-2020/03/25(proceeding)
+(書きかけ)
 
+| Position        | Name              |
+| ----------------| ---------------------|
+| Data Operator   | [Takaya Shibagaki](https://github.com/takayashibagaki) |
+| Engineer | [Amay077](https://github.com/amay077) |
+| Engineer/Designer | [ctyo](https://github.com/ctyo) |
+| Engineer/Project facilitator |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) ([Code for Nagoya](https://www.code4.nagoya/)) |
+| Engineer | [MOCHI*2](https://github.com/fussy113) |
+| Engineer | [Psyduck](https://github.com/yukou-isshiki) |
+| Engineer | *[takaHAL](https://github.com/takaHAL) |
+
+* 新規メンバー
 
 V1.0: 2020/03/09-2020/03/12
 
