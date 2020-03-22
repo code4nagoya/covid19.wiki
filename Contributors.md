@@ -1,11 +1,11 @@
 
-V２.0: 2020/03/１２-2020/03/25(proceeding)
+V2.0: 2020/03/12-2020/03/25(proceeding)
 (書きかけ)
 
 | Position        | Name              |
 | ----------------| ---------------------|
 | Data Operator/Negotiator | [Takaya Shibagaki](https://github.com/takayashibagaki) |
-| Engineer | [Amay077](https://github.com/amay077) |
+| Engineer | [amay077](https://github.com/amay077) |
 | Engineer/Designer | [ctyo](https://github.com/ctyo) |
 | Engineer/Project facilitator |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) ([Code for Nagoya](https://www.code4.nagoya/)) |
 | Engineer | *[mikkame](https://github.com/mikkame) |
