@@ -8,6 +8,7 @@ V2.0: 2020/03/12-2020/03/25(proceeding)
 | Engineer | [amay077](https://github.com/amay077) |
 | Engineer/Designer | [ctyo](https://github.com/ctyo) |
 | Engineer/Project facilitator |  [Hajime Miyauchi](https://github.com/hajime-miyauchi) ([Code for Nagoya](https://www.code4.nagoya/)) |
+| Engineer | *[maketomo](https://github.com/maketomo) |
 | Engineer | *[mikkame](https://github.com/mikkame) |
 | Engineer | [MOCHI*2](https://github.com/fussy113) |
 | Engineer | [Psyduck](https://github.com/yukou-isshiki) |
