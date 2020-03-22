@@ -2,8 +2,10 @@
 
 本番サイトURL:
 https://stopcovid19.code4.nagoya/
+
 開発サイトURL:
 https://dev-covid19-aichi.netlify.com/
+
 GitHubリポジトリ:
 https://github.com/code4nagoya/covid19
 
