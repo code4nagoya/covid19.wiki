@@ -17,6 +17,8 @@ V2.0: 2020/03/12-2020/03/25(proceeding)
 | Engineer/PR person | *[takeyabu](https://github.com/ozo360) |
 | Engineer | *[tmk815](https://github.com/tmk815)|
 | PR person | *[Hiroshi Kato](https://github.com/warumonogakari) |
+| Engineer | *[Miura55](https://github.com/Miura55) |
+| Engineer | *[Kimura Keisuke](https://github.com/MURAMASA2470) |
 
  `* 新規メンバー`
 
