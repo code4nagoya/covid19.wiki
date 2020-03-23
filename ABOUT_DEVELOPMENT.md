@@ -9,9 +9,9 @@ https://dev-covid19-aichi.netlify.com/
 GitHubリポジトリ:
 https://github.com/code4nagoya/covid19
 
-- [本番へのデプロイ方法](./HOW_TO_DEPLOY.md)
+- [本番へのデプロイ方法](https://github.com/code4nagoya/covid19/wiki/HOW_TO_DEPLOY)
 
-- [data.jsonの更新方法](./UPDATA_DATA.JSON.mdUPDATE_DATA.JSON.md)
+- [data.jsonの更新方法](https://github.com/code4nagoya/covid19/wiki/UPDATE_DATA.JSON)
 
 
 ## 参考になりそうなサイト
