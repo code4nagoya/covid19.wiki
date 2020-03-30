@@ -19,6 +19,7 @@ V2.0: 2020/03/12-2020/03/25(proceeding)
 | PR person | *[Hiroshi Kato](https://github.com/warumonogakari) |
 | Engineer | *[Miura55](https://github.com/Miura55) |
 | Engineer | *[Kimura Keisuke](https://github.com/MURAMASA2470) |
+| Engineer | *[間瀬太陽/mira_tech](https://github.com/mira-tech) |
 
  `* 新規メンバー`
 
