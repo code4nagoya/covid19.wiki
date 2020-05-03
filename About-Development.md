@@ -17,6 +17,8 @@ https://github.com/code4nagoya/covid19
 
 (200312 fussy113記述)
 
+(200503 amay077追記: 現在は [HOW_TO_DEPLOY_20200503](https://github.com/code4nagoya/covid19/wiki/HOW_TO_DEPLOY_20200503) を見てください)
+
 - [リポジトリのプルリク一覧ページ](https://github.com/code4nagoya/covid19/pulls)開きます。
 - 右上部分にある緑の`New Pull Request`ボタンをクリックします。
 
