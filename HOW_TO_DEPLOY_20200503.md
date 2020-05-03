@@ -8,9 +8,14 @@ written by @amay077 at 2020.5.3
 
 #### 2. [プルリクエスト一覧](https://github.com/code4nagoya/covid19/pulls) を開いて、1 があるか確認します
 
+image01.png
+
 #### 3. 1. がある場合、それをクリックします
 
 #### 4. File changed タブへ移動し、変更内容を確認します
+
+image02.png
+image03.png
 
 - data.json の変更のみ、且つ lastUpdate や date の日付が更新されただけの場合
     1. 新たなデータ更新は無し、リリース不要とみなして、Conversasion タブに戻り「Close」ボタンを押して作業終了です。
@@ -22,7 +27,7 @@ written by @amay077 at 2020.5.3
         1. Deploy preview に問題がある場合、Conversasion タブに戻り「Close」ボタンを押してください。その状況を Slack などで報告して作業終了です。
     4. 正常である場合、Conversasion タブに戻り「Merge」ボタンを押します。
 
-#### 5. 本番へデプロイするプルリクエストが自動で作成されます
+#### 5. 数分待つと、本番へデプロイするプルリクエストが自動で作成されます
 
 1. [プルリクエスト一覧](https://github.com/code4nagoya/covid19/pulls) を開いて「Release YYYY-MM-DD HH:mm:ss +0000」という名称のプルリクエストをクリックします
 2. 概要に、リリースに含めるプルリクエストの一覧が表示されるので、 **意図した修正のみが含まれるか** を確認します。
