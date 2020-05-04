@@ -1,35 +1,19 @@
 ## データの更新方法
 
-written by @amay077 at 2020.5.3
+- written by @amay077 at 2020.5.3
+- update by @amay077 at 2020.5.5
 
 ![image-20200503203838035](UPDATE_DATA_20200503.assets/image-20200503203838035.png)
 
 ### データの種類
 
 1. 感染者一覧 → 自動で適用されるため作業不要
-2. 遺伝子検査件数 → 愛知県HP の内容を Google スプレッドシート に転記
+2. 遺伝子検査件数 → 自動で適用されるため作業不要
 3. 感染症発生状況 → 愛知県HP の内容を Google スプレッドシート に転記
 
-2 と 3 について、手動の転記作業が必要です。
+3 について、手動の転記作業が必要です。
 
-感染者一覧および Google スプレッドシートに転記された 遺伝子検査件数 と 感染症発生状況 は、GitHub Actions により、毎日9時/13時/18時 に本システムへ取り込む Pull Request が送信されます。
-
-----
-
-### 遺伝子検査件数の転記方法
-
-* 転記元1: [愛知県内の感染者・遺伝子検査件数 - 愛知県](https://www.pref.aichi.jp/site/covid19-aichi/kansensya-kensa.html) の「3．愛知県内の検査件数」の表![image-20200503203910668](UPDATE_DATA_20200503.assets/image-20200503203910668.png)
-* 転記元2: [愛知県知事の Twitter](https://twitter.com/ohmura_hideaki) でつぶやかれる検査件数の画像（[例](https://twitter.com/ohmura_hideaki/status/1256162435515334657)）
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓
-
-* 転記先: [Google スプレッドシート - inspections_summary](https://docs.google.com/spreadsheets/d/1ivROd_s3AmvY480XKEZR_COAlx08gOGxZYRYubxghP0/edit#gid=0) の「シート1」シート![image-20200503204042085](UPDATE_DATA_20200503.assets/image-20200503204042085.png)
-
-1. 転記元1:愛知県HPの表に新たに追加された日のデータをスプレッドシートの最終行に転記する ※1
-2. 休祝日など愛知県HPが更新されない場合は、転記元2:愛知県知事のTwitterを探すと公開されている場合があるので、それをスプレッドシートの最終行に転記する。この場合、備考列に「出典:県知事Twitterより」を追記する。 ※2
-3. 愛知県HPの表の過去日付が週次に合算されたら、それをスプレッドシートに適用する
-4. 検査件数、陽性者数の計と、スプレッドシートシートの同列の合計が一致するか確認する（時間があれば。稀に愛知県HPが間違っていることもあるので要注意）
-5. 更新したら、Slack ※3 の「#データ_お知らせ」チャンネルで「inspections_summary を○月○日○時現在 のデータで更新しました。」と報告お願いします。
+感染者一覧および遺伝子検査件数、Google スプレッドシートに転記された 感染症発生状況 は、GitHub Actions により、毎日9時/13時/18時 に本システムへ取り込む Pull Request が送信されます。
 
 ----
 
