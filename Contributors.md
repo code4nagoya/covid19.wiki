@@ -2,7 +2,7 @@ V3.0: 2020/03/26-
 
 | Position        | Name              |
 | ----------------| ---------------------|
-|||
+|Engineer|*[Hase](https://github.com/HasegawaTadamitsu)|
 
 V2.0: 2020/03/12-2020/03/25
 (書きかけ)
